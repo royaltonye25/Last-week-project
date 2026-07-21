@@ -1,0 +1,36 @@
+body{
+  background-color: tan;
+}
+    h1 {
+      color: black;
+      text-align: center;
+    }
+    nav {
+    display: flex;
+    flex-direction: row;
+    gap: 4px;
+    justify-content: space-between;
+    }
+  .logo {
+    font-size: 14px;
+    
+    
+  }
+  
+  header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  a {
+    text-decoration: none;
+    color: #000;
+  }
+  button {
+    background-color: brown;
+    padding: 4px;
+  }
+  .hero{
+    background-color: tan;
+  }
